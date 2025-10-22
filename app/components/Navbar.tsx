@@ -1,7 +1,7 @@
 import React from 'react'
 import {Link} from "react-router";
 
-const Navbar:()=>Element = ()=>{
+const Navbar:() => React.JSX.Element = ()=>{
     return(
         <nav className={"navbar"}>
             <Link to={"/"}>
